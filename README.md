@@ -1,154 +1,100 @@
-\# ilmora — AI-Powered Study Partner Matching
+# ilmora — AI-Powered Study Partner Matching
 
-\*"Together, We Learn Better."\*
+*Together, We Learn Better.*
 
+**ilmora** is an AI-assisted study-partner matching platform concept designed to help university students find compatible peers, coordinate study sessions and build stronger academic support networks.
 
+The idea is simple: make finding the right person to study with easier, more structured and more accessible.
 
-\*\*ilmora\*\* matches university students with compatible study partners in under a minute and automatically books the session — so no student has to navigate their degree alone\[cite: 13, 18].
+---
 
+## 🎯 The Problem
 
+Starting university can be challenging, particularly for new and international students who may not yet have an established academic support network.
 
-\---
+Finding compatible study partners through random group chats or informal connections can be difficult. Students may share courses but have different schedules, learning preferences or academic goals.
 
+**ilmora aims to address this gap through compatibility-based peer matching.**
 
+## 💡 The Solution
 
-\## 🎯 The Problem \& Solution
+The proposed experience follows three main steps:
 
-Finding a reliable study partner shouldn't be left to luck or noisy group chats. New and international students often arrive on campus with no local network\[cite: 13, 17].
+1. **Create a profile** — Students provide information about their university courses, learning preferences and preferred study times.
+2. **Discover compatible peers** — The Study Sync Score™ (0–100%) represents compatibility using factors such as shared courses, complementary strengths and schedule preferences.
+3. **Connect and coordinate** — Students can mutually agree to connect, with the proposed experience incorporating email confirmations and Google Calendar scheduling.
 
+---
 
+## ✨ Key Features
 
-\*\*ilmora\*\* solves this in three simple steps\[cite: 19]:
+- **Study Sync Score™:** A compatibility-based scoring concept designed to make matching more transparent.
+- **Mutual Connect:** Students connect through mutual agreement rather than automatic pairing.
+- **Automated Scheduling:** Integration concept involving Gmail, Google Calendar and n8n workflows.
+- **Smart Match Insights:** Explanations of compatibility factors to help students understand potential matches.
+- **Post-Session Feedback:** A feedback mechanism intended to support future matching improvements.
 
-1\. \*\*Sign up\*\* with your university email and list your courses, learning style, and preferred study times\[cite: 13, 19].
+---
 
-2\. \*\*Get matched\*\* using the transparent \*\*Study Sync Score™ (0–100%)\*\*, which explains \*why\* you match with each peer (e.g., shared courses, complementary strengths, matching schedules)\[cite: 13, 21].
-
-3\. \*\*Sync \& study\*\* — once both students agree, confirmation emails and a shared Google Calendar event are created automatically\[cite: 13, 19].
-
-
-
-\---
-
-
-
-\## 🎥 Demo Video
-
-\- \*\*\[Watch `ilmora\_demo.mp4`](./ilmora\_demo.mp4)\*\* \*(83-second product walkthrough)\*
-
-
-
-\*(Tip: If you upload the video to YouTube as Unlisted later, you can replace this link with a clickable thumbnail!)\*
-
-
-
-\---
-
-
-
-\## 🖼️ Poster \& Pitch Deck
-
-\- \*\*Pitch Deck:\*\* \[View Presentation PDF](./ilmora%20—%20Presentation.pdf)
-
-\- \*\*Project Poster:\*\* !\[ilmora Poster](./ilmora\_poster.png)
-
-
-
-\*(If you include `game\_QR\_code.jpeg` in the repo, you can display it below as well.)\*
-
-
-
-\---
-
-
-
-\## ✨ Key Features
-
-\- \*\*Study Sync Score™:\*\* Transparent compatibility scoring based on courses, learning style, goals, and availability\[cite: 13, 21].
-
-\- \*\*Mutual Connect:\*\* You only connect when both students tap \*\*Sync\*\*\[cite: 20, 22].
-
-\- \*\*Automated Scheduling:\*\* Zero-effort Gmail confirmations and shared Google Calendar invites powered by n8n\[cite: 13, 23].
-
-\- \*\*Smart Insights:\*\* Explains the exact reasons behind every match rather than showing a random percentage\[cite: 20, 21].
-
-\- \*\*Post-Session Feedback:\*\* Session ratings feed back into the matching logic to improve future matches\[cite: 22].
-
-
-
-\---
-
-
-
-\## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 | Layer | Technology |
-
 |---|---|
+| Frontend | React, Vite, Tailwind CSS |
+| AI | OpenAI GPT-4o mini |
+| Automation | n8n workflows and webhooks |
+| Email | Gmail API |
+| Calendar | Google Calendar API |
+| Development Environment | Replit |
 
-| \*\*Frontend\*\* | React, Vite, Tailwind CSS (built in Replit) |
+---
 
-| \*\*AI Layer\*\* | OpenAI GPT-4o mini (qualitative profile analysis \& match reasoning) |
+## 🎥 Product Demonstration
 
-| \*\*Automation\*\* | n8n workflows \& webhooks |
+Explore the product walkthrough:
 
-| \*\*Email \& Calendar\*\* | Gmail API \& Google Calendar API |
+[▶ Watch the 83-second Ilmora Demo](./ilmora_demo.mp4)
 
+## 📑 Project Presentation
 
+- [View the 19-slide Pitch Deck](./ilmora%20%E2%80%94%20Presentation.pdf)
+- [View the Project Poster](./ilmora_poster.pdf)
 
-\---
+---
 
+## 🌍 Social Impact
 
+ilmora aligns with **United Nations Sustainable Development Goal 4: Quality Education**.
 
-\## 📂 Repository Contents
+By encouraging peer learning and helping students build academic support networks, the concept explores how technology can contribute to a more collaborative university experience.
+
+---
+
+## 👥 Team & Contributions
+
+Developed as a three-member university startup project.
+
+| Team Member | Role | Responsibilities |
+|---|---|---|
+| Zobia Mujeeb Ahamed | Co-founder & CEO | Vision, partnerships and sales |
+| Zeba Mujeeb Ahamed | Co-founder & CTO | Product, matching engine and automation |
+| Saher Afzal | Co-founder & COO | Student growth, ambassador initiatives and operations |
+
+**My contribution:** As Co-founder & COO, I focused on student growth initiatives, ambassador activities and operational planning, contributing to the development of Ilmora as a student-focused product concept.
+
+---
+
+## 📂 Repository Contents
 
 ```text
-
 ilmora/
-
-├── README.md                  Project overview \& documentation
-
-├── ilmora\_demo.mp4            Product demo video
-
-├── ilmora\_poster.png          Project poster
-
-├── ilmora — Presentation.pdf  19-slide pitch deck
-
-└── game\_QR\_code.jpeg          (Optional) QR code asset
-
+├── README.md
+├── ilmora_demo.mp4
+├── ilmora_poster.pdf
+├── ilmora — Presentation.pdf
+└── game_QR_code.jpeg
 ```
 
+---
 
-
-\---
-
-
-
-\## 🌍 Impact
-
-Supports \*\*UN SDG 4: Quality Education\*\* by helping students build stronger academic support networks through AI-augmented peer learning\[cite: 32, 34].
-
-
-
-\---
-
-
-
-\## 👥 Team
-
-| Name | Role |
-
-|---|---|
-
-| \*\*Zobia Mujeeb Ahamed\*\* | Co-founder \& CEO — Vision, Partnerships \& Sales |
-
-| \*\*Zeba Mujeeb Ahamed\*\* | Co-founder \& CTO — Product, Matching Engine \& Automation |
-
-| \*\*Saher Afzal\*\* | Co-founder \& COO — Student Growth, Ambassadors \& Operations |
-
-
-
-\*Al Ain University — Fundamentals of Innovation \& Entrepreneurship (2026–2027)\*
-
-
-
+*Al Ain University — Fundamentals of Innovation & Entrepreneurship (2026–2027)*
