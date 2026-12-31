@@ -30,19 +30,19 @@ The proposed experience follows three main steps:
 
 | 1. Student Profile | 2. Discover Compatible Peers |
 | :---: | :---: |
-| ![Student Profile](ss/profile_3.png) | ![Discover Peers](ss/Matches_2.webp) |
+| ![Student Profile](ss/profile.png) | ![Discover Peers](ss/Matches.webp) |
 
 | 3. Study Sync Score™ Breakdown | 4. Mutual Match |
 | :---: | :---: |
-| ![Study Sync Score Breakdown](ss/compatible-partner_3.png) | ![Your Matches](ss/match-partner_3.png) |
+| ![Study Sync Score Breakdown](ss/compatible-partner.png) | ![Your Matches](ss/match-partner.png) |
 
 | 5. Schedule a Session | 6. Confirmation |
 | :---: | :---: |
-| ![Schedule Session](ss/schedule-session_3.png) | ![Confirmation Screen](ss/confirmation_3.png) |
+| ![Schedule Session](ss/schedule-session.png) | ![Confirmation Screen](ss/confirmation.png) |
 
 ### 7. Automated Email Confirmation
 <p align="center">
-  <img src="ss/reminder-mail_3.png" alt="Automated Email Confirmation" width="550" />
+  <img src="ss/reminder-mail.png" alt="Automated Email Confirmation" width="550" />
 </p>
 
 ## 🛠️ Technology Stack
@@ -89,10 +89,10 @@ ilmora/
 ├── ilmora — Presentation.pdf
 ├── game_QR_code.jpeg
 └── ss/
-    ├── profile_3.png
-    ├── Matches_2.webp
-    ├── compatible-partner_3.png
-    ├── match-partner_3.png
-    ├── schedule-session_3.png
-    ├── confirmation_3.png
-    └── reminder-mail_3.png
+    ├── profile.png
+    ├── Matches.webp
+    ├── compatible-partner.png
+    ├── match-partner.png
+    ├── schedule-session.png
+    ├── confirmation.png
+    └── reminder-mail.png
