@@ -30,7 +30,7 @@ The proposed experience follows three main steps:
 
 | 1. Student Profile | 2. Discover Compatible Peers |
 | :---: | :---: |
-| ![Student Profile](ss/profile.png) | ![Discover Peers](ss/Matches.webp) |
+| ![Student Profile](ss/profile.png) | ![Discover Peers](ss/Matches.png) |
 
 | 3. Study Sync Score™ Breakdown | 4. Mutual Match |
 | :---: | :---: |
