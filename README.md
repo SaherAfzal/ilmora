@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ilmora-banner.webp"
+  <img src="./ss/ilmora-banner.webp"
        alt="Ilmora — Together, We Learn Better"
        width="100%">
 </p>
