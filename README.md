@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./ilmora-banner.webp"
+       alt="Ilmora — Together, We Learn Better"
+       width="100%">
+</p>
+
 # ilmora — AI-Powered Study Partner Matching
 **Together, We Learn Better.**
 
